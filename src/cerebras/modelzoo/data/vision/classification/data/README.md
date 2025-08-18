@@ -43,7 +43,7 @@ wget https://image-net.org/data/ILSVRC/2012/ILSVRC2012_devkit_t12.tar.gz
 
 If you don't have `train/` and/or `val/` directories in this format, you can find the original dataset on the ImageNet official website (https://image-net.org/download.php). You may need to register and request download permission. After download, you should have `ILSVRC2012_img_train.tar`, `ILSVRC2012_img_val.tar`. 
 
-Once you have all three tar files, you would need to extract and preprocess the archives into the appropriate directory structure. The simplest way is to initialize torchvision.datasets.ImageNet once.
+Once you have all three tar files, you would need to extract and preprocess the archives into the appropriate directory structure. The simplest way is to follow the [directions from Meta](https://github.com/facebookarchive/fb.resnet.torch/blob/master/INSTALL.md#download-the-imagenet-dataset). The processed data can be verified with the following script:
 
 ```
 import torchvision
