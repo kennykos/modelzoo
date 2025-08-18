@@ -76,7 +76,7 @@ trainer:
   fit:
     train_dataloader:
       data_processor: ImageNet1KProcessor
-      data_dir: ./computer_vision/datasets/imagenet/imagenet1k_ilsvrc2012
+      data_dir: imagenet_dir
       num_classes: 1000
       batch_size: 1470
       image_size:
@@ -119,7 +119,7 @@ trainer:
       use_worker_cache: true
     val_dataloader: &id001
       data_processor: ImageNet1KProcessor
-      data_dir: ./computer_vision/datasets/imagenet/imagenet1k_ilsvrc2012
+      data_dir: imagenet_dir
       num_classes: 1000
       batch_size: 1470
       image_size:
