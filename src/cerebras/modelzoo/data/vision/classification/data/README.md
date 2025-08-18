@@ -49,5 +49,5 @@ Once you have all three tar files, you would need to extract and preprocess the 
 import torchvision
 root_dir = <path_to_ILSVRC2012_img_{split}.tar>
 torchvision.datasets.ImageNet(root=root_dir, split="train")
-torchvision.datasets.ImageNet(root=root_dir, split="val)
+torchvision.datasets.ImageNet(root=root_dir, split="val")
 ```
